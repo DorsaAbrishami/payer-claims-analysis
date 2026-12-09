@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: claims
+    schema: claims
+    tables:
+      - name: beneficiaries
+      - name: inpatient_claims
+      - name: outpatient_claims
+      - name: providers

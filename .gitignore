@@ -1,2 +1,4 @@
 claims.db
 *.csv
+.venv/
+logs/
